@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   authors: [{ name: siteConfig.fullName, url: siteConfig.url }],
   creator: siteConfig.fullName,
-  icons: { icon: { url: "/favicon-v2.png", type: "image/png" }, apple: "/favicon-v2.png" },
+  icons: { icon: { url: "/favicon-v3.png", type: "image/png" }, apple: "/favicon-v3.png" },
   robots: { index: true, follow: true },
   alternates: { canonical: siteConfig.url },
   openGraph: {
