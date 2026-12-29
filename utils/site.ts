@@ -15,7 +15,7 @@ export const siteConfig = {
   description: `Self-taught full stack developer and Computer Science student from ${city}, ${country}. Building web applications with React, Next.js, TypeScript, and Node.js.`,
   url: "https://abdulrdeveloper.me",
   blogUrl: "https://blog.abdulrdeveloper.me",
-  ogImage: "/og-image.png",
+  ogImage: "/og-banner.png",
   email,
   jobTitle,
   location: `${city}, ${country}`,
